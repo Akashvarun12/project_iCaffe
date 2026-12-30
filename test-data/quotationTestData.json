@@ -1,0 +1,23 @@
+{
+  "partyType": "Shipper",
+  "validityFrom": "today",
+  "validityTo": "31/10/2026",
+  "preparedBy": "Shivam",
+  "cargoType": "General",
+  "shippingTerm": "EXW",
+  "shipmentBasic": "LCL",
+  "pol": "Mumbai (ex Bombay):INBOM",
+  "pod": "Nice:FRNCE",
+  "grossWeight": "150",
+  "packageCount": "15",
+  "commodity": "CMD | Not Required Test (General)",
+  "carrier": "hans shipline",
+  "chargeType": "Taxable",
+  "chargeStage": "Transport",
+  "transportCharge": "Transport Charges",
+  "currency": "INR",
+  "chargeUnit": "KGS",
+  "buyRate": "10",
+  "salesRate": "20",
+  "minimumAmount": "15"
+}

@@ -1,0 +1,11 @@
+{
+  "costCenter": "Noida",
+  "vendor": "Hikvision India Pvt. Ltd.",
+  "vendorInvoiceNumber": "11",
+  "charge": "Transport Charge",
+  "unit": "Kgs",
+  "quantity": "1",
+  "rate": "200",
+  "docketNumber": "00202/NDL/ES/D/2627",
+  "narration": "testing record"
+}

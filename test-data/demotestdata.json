@@ -1,0 +1,81 @@
+{
+  "division": "Export Sea",
+  "outstandingReport": {
+    "email": "shivam@hanssupport.com"
+  },
+  "party": {
+    "role": "Shipper",
+    "nameSuffix": "Logistics Pvt. Ltd.",
+    "address": {
+      "customsBranchSrNo": "1",
+      "addressLine1": "test address 01",
+      "city": "noida",
+      "state": "09",
+      "country": "IN",
+      "pinCode": "101010",
+      "gstType": "G",
+      "gstState": "09",
+      "gstRegistrationNumber": "09AABCU9603R1ZM",
+      "isDefault": true
+    },
+    "contact": {
+      "department": "Sales Team",
+      "contactPerson": "John Doe",
+      "phone": "1234567890",
+      "mobile": "1234567890",
+      "marketingBranch": "Company",
+      "marketingEmail": "test@example.com",
+      "marketingPhone": "1234567890",
+      "marketingPerson": "Shivam Singh"
+    }
+  },
+  "ledgerAccountType": "Sundry Debtors",
+  "quotation": {
+    "partyType": "Shipper",
+    "validityFrom": "today",
+    "validityTo": "30/12/2026",
+    "preparedBy": "Shivam",
+    "cargoType": "General",
+    "shippingTerm": "EXW",
+    "shipmentBasic": "LCL",
+    "pol": "Mumbai (ex Bombay):INBOM",
+    "pod": "Nice:FRNCE",
+    "grossWeight": "150",
+    "packageCount": "15",
+    "commodity": "CMD | Not Required Test (General)",
+    "carrier": "hans shipline",
+    "chargeType": "Taxable",
+    "chargeStage": "Transport",
+    "transportCharge": "Transport Charges",
+    "currency": "INR",
+    "chargeUnit": "KGS",
+    "buyRate": "10",
+    "salesRate": "20",
+    "minimumAmount": "15"
+  },
+  "shipmentRegistration": {
+    "jobType": "CC-FF",
+    "momentType": "PORT TO PORT",
+    "shipmentNature": "Direct",
+    "shipmentType": "Direct",
+    "consignee": "Apollo India Pvt. Ltd.",
+    "overseasAgent1": "Hans Overseas Agent",
+    "vessel": "Sst Harbour 01"
+  },
+  "billOfLading": {
+    "masterBLDate": "30/12/2026",
+    "masterBLNo": "MASTERBL123456",
+    "notifySameAsConsignee": true,
+    "receiptPlace": "Busan"
+  },
+  "receiptVoucher": {
+    "costCenter": "Noida",
+    "bankBook": "ICICI Bank",
+    "paymentBy": "NEFT",
+    "transactionNumber": "01",
+    "tdsOnAmount": "0",
+    "narration": "Automated receipt voucher",
+    "paymentPurpose": "On Account",
+    "settlementPaymentPurpose": "Against Reference"
+  }
+}

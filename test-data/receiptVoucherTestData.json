@@ -1,0 +1,12 @@
+{
+  "costCenter": "Noida",
+  "bankBook": "ICICI Bank",
+  "amount": "3600",
+  "paymentBy": "NEFT",
+  "transactionNumber": "03",
+  "accountName": "Sst Shipper ABC",
+  "tdsOnAmount": "0",
+  "narration": "Automated receipt voucher",
+  "paymentPurpose": "Against Reference",
+  "invoiceNumber": ""
+}

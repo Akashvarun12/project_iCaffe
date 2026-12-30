@@ -1,0 +1,85 @@
+{
+  "role": "Shipper",
+  "name": "Hikvision India Pvt. Ltd.",
+  "modifyname": "Sst Shipper Shipperr LTD",
+  "address": {
+    "customsBranchSrNo": "1",
+    "addressLine1": "test address 01",
+    "city": "noida",
+    "state": "09",
+    "country": "IN",
+    "pinCode": "101010",
+    "gstType": "G",
+    "gstState": "09",
+    "gstRegistrationNumber": "09AABCU9603R1ZM",
+    "isDefault": true
+  },
+  "contact": {
+    "department": "Sales Team",
+    "contactPerson": "John Doe",
+    "phone": "1234567890",
+    "mobile": "1234567890",
+    "marketingBranch": "Company",
+    "marketingEmail": "test@example.com",
+    "marketingPhone": "1234567890",
+    "marketingPerson": "Shivam Singh"
+  },
+
+
+
+  "role1": "Consignee",
+  "name1": "Test Consignee A",
+  "modifyname1": "Test Automation Consigneee",
+  "address1C": {
+    "customsBranchSrNo": "1",
+    "addressLine1": "test address 01",
+    "city": "noida",
+    "state": "09",
+    "country": "IN",
+    "pinCode": "101010",
+    "gstType": "G",
+    "gstState": "09",
+    "gstRegistrationNumber": "09AABCU9603R1ZM",
+    "isDefault": true
+  },
+  "contact1C": {
+    "department": "Sales Team",
+    "contactPerson": "John Doe",
+    "phone": "1234567890",
+    "mobile": "1234567890",
+    "marketingBranch": "Company",
+    "marketingEmail": "test@example.com",
+    "marketingPhone": "1234567890",
+    "marketingPerson": "Shivam Singh"
+  },
+
+
+
+  "role2": "OverSeas Agent",
+  "name2": "Test OverSeas Agent A",
+  "modifyname2": "Test OverSeas Agenttttt",
+  "address2C": {
+    "customsBranchSrNo": "1",
+    "addressLine1": "test address 01",
+    "city": "noida",
+    "state": "09",
+    "country": "IN",
+    "pinCode": "101010",
+    "gstType": "G",
+    "gstState": "09",
+    "gstRegistrationNumber": "09AABCU9603R1ZM",
+    "isDefault": true
+  },
+  "contact2C": {
+    "department": "Sales Team",
+    "contactPerson": "John Doe",
+    "phone": "1234567890",
+    "mobile": "1234567890",
+    "marketingBranch": "Company",
+    "marketingEmail": "test@example.com",
+    "marketingPhone": "1234567890",
+    "marketingPerson": "Shivam Singh"
+  }
+  
+
+}

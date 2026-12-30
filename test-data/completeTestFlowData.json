@@ -1,0 +1,158 @@
+{
+  "division": "Export Sea",
+  "party": {
+    "role": "Shipper",
+    "name": "Sst Shipper BBA",
+    "modifyname": "Sst Shipper Shipperr LTD",
+    "address": {
+      "customsBranchSrNo": "1",
+      "addressLine1": "test address 01",
+      "city": "noida",
+      "state": "09",
+      "country": "IN",
+      "pinCode": "101010",
+      "gstType": "G",
+      "gstState": "09",
+      "gstRegistrationNumber": "09AABCU9603R1ZM",
+      "isDefault": true
+    },
+    "contact": {
+      "department": "Sales Team",
+      "contactPerson": "John Doe",
+      "phone": "1234567890",
+      "mobile": "1234567890",
+      "marketingBranch": "Company",
+      "marketingEmail": "test@example.com",
+      "marketingPhone": "1234567890",
+      "marketingPerson": "Shivam Singh"
+    },
+    "role1": "Consignee",
+    "name1": "Sst Consignee BBA",
+    "modifyname1": "Test Automation Consigneee",
+    "address1C": {
+      "customsBranchSrNo": "1",
+      "addressLine1": "test address 01",
+      "city": "noida",
+      "state": "09",
+      "country": "IN",
+      "pinCode": "101010",
+      "gstType": "G",
+      "gstState": "09",
+      "gstRegistrationNumber": "09AABCU9603R1ZM",
+      "isDefault": true
+    },
+    "contact1C": {
+      "department": "Sales Team",
+      "contactPerson": "John Doe",
+      "phone": "1234567890",
+      "mobile": "1234567890",
+      "marketingBranch": "Company",
+      "marketingEmail": "test@example.com",
+      "marketingPhone": "1234567890",
+      "marketingPerson": "Shivam Singh"
+    },
+    "role2": "OverSeas Agent",
+    "name2": "Sst Overseas Agent BBA",
+    "modifyname2": "Test OverSeas Agenttttt",
+    "address2C": {
+      "customsBranchSrNo": "1",
+      "addressLine1": "test address 01",
+      "city": "noida",
+      "state": "09",
+      "country": "IN",
+      "pinCode": "101010",
+      "gstType": "G",
+      "gstState": "09",
+      "gstRegistrationNumber": "09AABCU9603R1ZM",
+      "isDefault": true
+    },
+    "contact2C": {
+      "department": "Sales Team",
+      "contactPerson": "John Doe",
+      "phone": "1234567890",
+      "mobile": "1234567890",
+      "marketingBranch": "Company",
+      "marketingEmail": "test@example.com",
+      "marketingPhone": "1234567890",
+      "marketingPerson": "Shivam Singh"
+    }
+  },
+  "ledgerAccountType": "Current Liabilities",
+  "quotation": {
+    "partyType": "Shipper",
+    "validityFrom": "today",
+    "validityTo": "30/12/2026",
+    "preparedBy": "Shivam",
+    "cargoType": "General",
+    "shippingTerm": "EXW",
+    "shipmentBasic": "LCL",
+    "pol": "Mumbai (ex Bombay):INBOM",
+    "pod": "Nice:FRNCE",
+    "grossWeight": "150",
+    "packageCount": "15",
+    "commodity": "CMD | Not Required Test (General)",
+    "carrier": "hans shipline",
+    "chargeType": "Taxable",
+    "chargeStage": "Transport",
+    "transportCharge": "Transport Charges",
+    "currency": "INR",
+    "chargeUnit": "KGS",
+    "buyRate": "10",
+    "salesRate": "20",
+    "minimumAmount": "15"
+  },
+  "shipmentRegistration": {
+    "jobType": "CC-FF",
+    "momentType": "PORT TO PORT",
+    "shipmentNature": "Direct",
+    "shipmentType": "Direct",
+    "vessel": "Sst Harbour 01"
+  },
+  "billOfLading": {
+    "docketNo": "00140/NDL/ES/D/2627",
+    "masterBLDate": "31/10/2026",
+    "masterBLNo": "MASTERBL123456",
+    "notifySameAsConsignee": true,
+    "receiptPlace": "Busan"
+  },
+  "receiptVoucher": {
+    "costCenter": "NOIDA",
+    "bankBook": "ICICI Bank",
+    "amount": "",
+    "paymentBy": "NEFT",
+    "transactionNumber": "01",
+    "accountName": "Sst Shipper ABB",
+    "tdsOnAmount": "0",
+    "narration": "Automated receipt voucher",
+    "paymentPurpose": "Against Reference"
+  },
+  "tradeInvoice": {
+    "costCenter": "Noida",
+    "vendor": "Hikvision India Pvt. Ltd.",
+    "vendorInvoiceNumber": "11",
+    "charge": "Transport Charge",
+    "unit": "Kgs",
+    "quantity": "1",
+    "rate": "200",
+    "docketNumber": "00202/NDL/ES/D/2627",
+    "narration": "testing record"
+  },
+  "paymentVoucher": {
+    "costCenter": "Noida",
+    "bankBook": "ICICI Bank",
+    "paymentBy": "NEFT",
+    "transactionNumber": "06",
+    "tdsOnAmount": "0",
+    "narration": "Automated payment voucher",
+    "paymentPurpose": "Against Reference"
+  },
+
+  "Non Trade invoice": {
+    "costCenter": "Noida",
+    "vendorInvoiceNumber": "NT-01",
+    "item": "87732-priya",
+    "quantity": "1",
+    "narration": "Automated non-trade invoice"
+  }
+  
+}

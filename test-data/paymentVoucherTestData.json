@@ -1,0 +1,11 @@
+{
+  "costCenter": "Noida",
+  "bankBook": "ICICI Bank",
+  "amount": "500",
+  "paymentBy": "NEFT",
+  "transactionNumber": "05",
+  "accountName": "Hikvision India Pvt. Ltd.",
+  "tdsOnAmount": "0",
+  "narration": "Automated payment voucher",
+  "paymentPurpose": "Against Reference"
+}

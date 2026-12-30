@@ -2,7 +2,11 @@
 # Playwright
 node_modules/
 /test-results/
+/test-videos/
 /playwright-report/
+/allure-results/
+/allure-report/
+/test-reports/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
